@@ -1,0 +1,1 @@
+var e=`/assets/credito-ad-vTzdSrKD.jpg`;export{e as t};

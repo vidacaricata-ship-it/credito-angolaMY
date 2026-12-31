@@ -1,0 +1,1 @@
+var e=`/assets/logo-credito-facil-Cgl-zVwo.webp`;export{e as t};
